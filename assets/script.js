@@ -73,7 +73,7 @@ const CONFIG = {
   downloadLinks: {
     BASE: [
       {
-        label: "Direct Download (ISO)",
+        label: "Mirror Download (ISO)",
         icon: "fas fa-download",
         url: "#", // ← isi URL .iso di server sendiri bila sudah ada
         download: true,
@@ -81,12 +81,12 @@ const CONFIG = {
       {
         label: "SourceForge",
         icon: "fas fa-server",
-        url: "https://sourceforge.net/projects/t4n-os/",
+        url: "https://sourceforge.net/projects/t4n-os/files/BASE/",
       },
       {
         label: "Google Drive",
         icon: "fab fa-google-drive",
-        url: "https://drive.google.com/drive/folders/1n46pLVusTyGlu3k04HpDBTO6E1t7j7ud?usp=drive_link",
+        url: "https://drive.google.com/drive/folders/10VTPG46g15_egipTeuczToEMbOshKKgX?usp=drive_link",
       },
       {
         label: "Torrent",
@@ -96,7 +96,7 @@ const CONFIG = {
     ],
     XFCE: [
       {
-        label: "Direct Download (ISO)",
+        label: "Mirror Download (ISO)",
         icon: "fas fa-download",
         url: "#", // ← isi URL .iso di server sendiri bila sudah ada
         download: true,
@@ -104,12 +104,35 @@ const CONFIG = {
       {
         label: "SourceForge",
         icon: "fas fa-server",
-        url: "https://sourceforge.net/projects/t4n-os/",
+        url: "https://sourceforge.net/projects/t4n-os/files/XFCE/",
       },
       {
         label: "Google Drive",
         icon: "fab fa-google-drive",
-        url: "https://drive.google.com/drive/folders/1n46pLVusTyGlu3k04HpDBTO6E1t7j7ud?usp=drive_link",
+        url: "https://drive.google.com/drive/folders/1fvo8t48Fr1MPelCZPUUeXgJjnpJEuN09?usp=drive_link",
+      },
+      {
+        label: "Torrent",
+        icon: "fas fa-globe",
+        url: "#",
+      },
+    ],
+      COSMIC: [
+      {
+        label: "Mirror Download (ISO)",
+        icon: "fas fa-download",
+        url: "#", // ← isi URL .iso di server sendiri bila sudah ada
+        download: true,
+      },
+      {
+        label: "SourceForge",
+        icon: "fas fa-server",
+        url: "https://sourceforge.net/projects/t4n-os/files/COSMIC/",
+      },
+      {
+        label: "Google Drive",
+        icon: "fab fa-google-drive",
+        url: "https://drive.google.com/drive/folders/1pZP_Ngp4wYTLq1G1x8cKbm84aVp8knAO?usp=drive_link",
       },
       {
         label: "Torrent",
@@ -587,7 +610,7 @@ function initDownloadModal() {
 
       /* Jika versi tidak punya mirror sama sekali → pesan fallback */
       linksEl.innerHTML =
-        (buttons || "<p>Link download belum tersedia.</p>") + verify;
+        (buttons || "<p>The download link is not yet available.</p>") + verify;
 
       modal.classList.add("active");
     });
