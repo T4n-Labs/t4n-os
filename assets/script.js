@@ -86,7 +86,7 @@ const CONFIG = {
       {
         label: "Google Drive",
         icon: "fab fa-google-drive",
-        url: "https://drive.google.com/drive/folders/10VTPG46g15_egipTeuczToEMbOshKKgX?usp=drive_link",
+        url: "https://drive.google.com/drive/folders/1mdDIiDnduZN_ZGQ8DJZPVODfQkMfS7xR?usp=drive_link",
       },
       {
         label: "Torrent",
@@ -132,7 +132,7 @@ const CONFIG = {
       {
         label: "Google Drive",
         icon: "fab fa-google-drive",
-        url: "https://drive.google.com/drive/folders/1pZP_Ngp4wYTLq1G1x8cKbm84aVp8knAO?usp=drive_link",
+        url: "https://drive.google.com/drive/folders/1CckxgeFGDkwJhZDXvzcO4YVaIvHcD4us?usp=drive_link",
       },
       {
         label: "Torrent",
