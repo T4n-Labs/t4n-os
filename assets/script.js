@@ -109,7 +109,7 @@ const CONFIG = {
       {
         label: "Google Drive",
         icon: "fab fa-google-drive",
-        url: "https://drive.google.com/drive/folders/1fvo8t48Fr1MPelCZPUUeXgJjnpJEuN09?usp=drive_link",
+        url: "https://drive.google.com/drive/folders/1u6R-O1Re6jXKZciOfXZtbBYQSIDMq1P7?usp=drive_link",
       },
       {
         label: "Torrent",
