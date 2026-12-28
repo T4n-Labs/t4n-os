@@ -75,7 +75,7 @@ const CONFIG = {
       {
         label: "Mirror Download (ISO)",
         icon: "fas fa-download",
-        url: "#", // ← isi URL .iso di server sendiri bila sudah ada
+        url: "https://mirror.t4nlabs.web.id/BASE/t4n_os-live-x86_64-20261226-base.iso",
         download: true,
       },
       {
@@ -98,7 +98,7 @@ const CONFIG = {
       {
         label: "Mirror Download (ISO)",
         icon: "fas fa-download",
-        url: "#", // ← isi URL .iso di server sendiri bila sudah ada
+        url: "https://mirror.t4nlabs.web.id/XFCE/t4n_os-live-x86_64-20261226-xfce.iso", // ← isi URL .iso di server sendiri bila sudah ada
         download: true,
       },
       {
@@ -121,7 +121,7 @@ const CONFIG = {
       {
         label: "Mirror Download (ISO)",
         icon: "fas fa-download",
-        url: "#", // ← isi URL .iso di server sendiri bila sudah ada
+        url: "https://mirror.t4nlabs.web.id/COSMIC/t4n_os-live-x86_64-20261226-cosmic.iso",
         download: true,
       },
       {
@@ -601,12 +601,24 @@ function initDownloadModal() {
         })
         .join("");
 
-      /* Petunjuk verifikasi setelah download (selalu tampil) */
+      /* File verifikasi: satu folder dengan ISO di mirror */
+      const base = `https://mirror.t4nlabs.web.id/${version}`;
+      const files = ["sha256sum.txt", "sha256sum.txt.asc", "T4nLabs-public-key.asc"];
       const verify = `
-            <p style="margin-top:12px; font-size:.8rem; color:var(--text-muted);">
-                Verify after download:<br>
-                <code style="color:var(--forest-light);">sha256sum t4nos-${version.toLowerCase()}*.iso</code>
-            </p>`;
+            <div class="verify-box">
+                <p>Verification files</p>
+                ${files
+                  .map(
+                    (f) => `<a class="verify-file" href="${base}/${f}" download>
+                    <i class="fas fa-file-shield"></i><span>${f}</span><i class="fas fa-download"></i>
+                </a>`,
+                  )
+                  .join("")}
+                <p>Verify after download</p>
+                <pre>gpg --import T4nLabs-public-key.asc
+gpg --verify sha256sum.txt.asc sha256sum.txt
+sha256sum -c sha256sum.txt</pre>
+            </div>`;
 
       /* Jika versi tidak punya mirror sama sekali → pesan fallback */
       linksEl.innerHTML =

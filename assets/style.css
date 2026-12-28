@@ -1232,3 +1232,19 @@ footer {
         padding: 12px 8px;
     }
 }
+
+/* --- Modal download: file verifikasi --- */
+.verify-box { margin-top: 20px; padding-top: 4px; border-top: 1px solid var(--border-forest); }
+.verify-box p { margin: 14px 0 8px; font-size: .75rem; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
+.verify-file {
+    display: flex; align-items: center; gap: 10px; margin-bottom: 6px; padding: 9px 12px;
+    font: .8rem var(--font-mono); color: var(--text-main); text-decoration: none;
+    border: 1px solid var(--border-forest); border-radius: var(--border-radius); transition: var(--transition);
+}
+.verify-file span { flex: 1; overflow-wrap: anywhere; }
+.verify-file i { color: var(--forest-light); }
+.verify-file:hover, .verify-file:focus-visible { background: rgba(45, 106, 79, 0.18); border-color: var(--forest-light); }
+.verify-box pre {
+    padding: 12px; overflow-x: auto; font: .75rem/1.8 var(--font-mono); color: var(--forest-light);
+    background: var(--black-night); border-radius: var(--border-radius);
+}
